@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Практика по классам и итоговые тесты по четырём темам безопасности на дорогах.">
+  <title>Интерактивные тесты по ПДД · Пешеход 2.0</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="learning.css">
+  <link rel="stylesheet" href="quiz-print.css">
+  <script defer src="questions.js"></script>
+  <script defer src="test.js"></script>
+</head>
+<body class="learning-page">
+  <a class="learn-skip" href="#main">К содержанию</a>
+  <header class="learning-header">
+    <div class="learn-container learning-header-inner">
+      <a class="learning-brand" href="index.html">Пешеход 2.0</a>
+      <nav class="learning-links" aria-label="Основное меню">
+        <a href="index.html">Главная</a>
+        <a href="materials.html">Материалы</a>
+        <a href="test.html" aria-current="page">Тесты</a>
+      </nav>
+      <a class="learning-about" href="index.html#about">О проекте</a>
+    </div>
+  </header>
+<main id="main">
+  <div class="learn-container quiz-container">
+    <nav class="learn-crumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span aria-current="page">Тесты</span></nav>
+    <section class="quiz-start" id="quiz-start">
+      <p class="learn-kicker">ПРАКТИКА ПО ПДД</p>
+      <h1>Проверь себя</h1>
+      <p class="quiz-lead">Выбери класс или тему. Тест из 20 вопросов можно пройти на сайте или распечатать.</p>
+      <div class="quiz-picker" aria-label="Выбор класса">
+        <button type="button" class="quiz-level-card" data-grade="1-2"><strong>1–2 классы</strong><span>Сигналы, переходы и поездки со взрослыми</span><small>20 вопросов</small></button>
+        <button type="button" class="quiz-level-card" data-grade="3-4"><strong>3–4 классы</strong><span>Маршрут до школы и поведение в транспорте</span><small>20 вопросов</small></button>
+        <button type="button" class="quiz-level-card" data-grade="5-7"><strong>5–7 классы</strong><span>Знаки, видимость и движение по дорожкам</span><small>20 вопросов</small></button>
+        <button type="button" class="quiz-level-card" data-grade="8-9"><strong>8–9 классы</strong><span>Перекрёстки, СИМ и слепые зоны</span><small>20 вопросов</small></button>
+        <button type="button" class="quiz-level-card" data-grade="10-11"><strong>10–11 классы</strong><span>Дорожные сценарии и применение ПДД</span><small>20 вопросов</small></button>
+      </div>
+      <section class="quiz-topics">
+        <h2>Итоговые тесты по темам</h2>
+        <div class="grade-tabs"><a href="test.html?topic=pedestrians">Пешеходы</a><a href="test.html?topic=situations">Дорожные ситуации</a><a href="test.html?topic=cycling">Велосипед и СИМ</a><a href="test.html?topic=passengers">Пассажиры</a></div>
+      </section>
+      <noscript><p>Для теста включите JavaScript. <a href="materials.html">Памятки доступны без теста</a>.</p></noscript>
+    </section>
+    <section id="quiz-intro" class="quiz-intro" hidden aria-labelledby="quiz-intro-title">
+      <p class="learn-kicker" id="quiz-intro-kind">ИНТЕРАКТИВНЫЙ ТЕСТ</p>
+      <h1 id="quiz-intro-title"></h1>
+      <p class="quiz-lead" id="quiz-intro-copy"></p>
+      <div class="quiz-actions">
+        <button type="button" class="learn-button learn-button-main" id="quiz-begin">Начать</button>
+        <button type="button" class="learn-button learn-button-outline" id="quiz-resume" hidden>Продолжить</button>
+        <a class="learn-button learn-button-outline" href="test.html">Все тесты</a>
+      </div>
+    </section>
+    <section id="quiz-run" class="quiz-run" hidden aria-labelledby="question-text">
+      <div class="quiz-run-heading"><p class="learn-kicker" id="quiz-label"></p><a href="test.html">К списку тестов</a></div>
+      <div class="quiz-layout">
+        <div class="quiz-panel">
+          <p class="quiz-step" id="quiz-step"></p>
+          <h1 id="question-text" tabindex="-1"></h1>
+          <form id="quiz-answer">
+            <fieldset>
+              <legend class="learn-sr">Выбери один вариант ответа</legend>
+              <div id="quiz-options" class="quiz-options"></div>
+            </fieldset>
+            <div class="quiz-feedback" id="quiz-feedback" role="status" hidden></div>
+            <div class="quiz-actions quiz-answer-actions">
+              <button type="button" class="learn-button learn-button-outline" id="quiz-back" disabled>Предыдущий</button>
+              <button type="submit" class="learn-button learn-button-main" id="quiz-check" disabled>Проверить ответ</button>
+              <button type="button" class="learn-button learn-button-main" id="quiz-next" hidden>Следующий вопрос</button>
+            </div>
+          </form>
+        </div>
+        <aside class="quiz-sidebar">
+          <h2>Ход теста</h2>
+          <p id="quiz-progress-copy" aria-live="polite"></p>
+          <progress id="quiz-progress" value="0" max="20" aria-label="Количество проверенных ответов"></progress>
+          <div class="quiz-map" id="quiz-map" aria-label="Номера вопросов"></div>
+        </aside>
+      </div>
+    </section>
+    <section id="quiz-result" class="quiz-result" hidden aria-labelledby="quiz-result-title">
+      <p class="learn-kicker">РЕЗУЛЬТАТ</p>
+      <h1 id="quiz-result-title" tabindex="-1"></h1>
+      <p id="quiz-result-copy" class="quiz-lead"></p>
+      <div class="quiz-actions">
+        <button type="button" id="quiz-repeat" class="learn-button learn-button-main">Пройти заново</button>
+        <button type="button" id="quiz-mistakes" class="learn-button learn-button-outline" hidden>Повторить ошибки</button>
+        <a class="learn-button learn-button-outline" href="materials.html">Вернуться к материалам</a>
+      </div>
+      <details class="quiz-review-details"><summary>Посмотреть разбор всех ответов</summary><ol id="quiz-review" class="quiz-review"></ol></details>
+    </section>
+    <section id="quiz-print-tools" hidden>
+      <h2>Тест на бумаге</h2>
+      <p>В бланке все 20 вопросов. Их порядок и нумерация ответов одинаковы при каждой печати и могут отличаться от онлайн-теста.</p>
+      <div class="quiz-actions">
+        <button type="button" class="learn-button learn-button-main" id="print-test">Распечатать тест</button>
+        <button type="button" class="learn-button learn-button-outline" id="print-key">Распечатать ответы</button>
+      </div>
+    </section>
+  </div>
+</main>
+<article id="quiz-paper"></article>
+ <footer class="footer"><span>© Пешеход 2.0</span></footer>
+</body>
+</html>

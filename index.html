@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Пешеход 2.0 — безопасность начинается с тебя</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="learning.css">
+</head>
+<body>
+  <header class="header home-learning-links">
+    <a class="brand" href="index.html"><span class="brand-icon">♟</span><span>Пешеход 2.0</span></a>
+    <nav class="nav">
+      <a href="#home">Главная</a><a class="home-learning-link" href="materials.html">Материалы</a><a class="home-learning-link" href="test.html">Тесты</a>
+    </nav>
+    <a class="about-btn" href="#about">О проекте</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">ПЕШЕХОД 2.0</p>
+        <h1>Безопасность<br>начинается с тебя</h1>
+        <p class="hero-text">Простая и понятная памятка по безопасному поведению на дороге. Изучай правила, разбирай ситуации и проверяй свои знания.</p>
+        <a class="primary-btn" href="#memo">Начать памятку <span>→</span></a>
+      </div>
+      <div class="hero-bottom">
+        <div><span>✓</span> Понятные правила</div><div><span>◈</span> Реальные ситуации</div><div><span>▢</span> Полезные советы</div>
+      </div>
+    </section>
+
+    <section class="section memo-section" id="memo">
+      <div class="section-heading">
+        <span class="section-label">ПАМЯТКА</span>
+        <h2>Главные правила в одном месте</h2>
+        <p>Переключай карточки и быстро повторяй то, что пригодится на дороге.</p>
+      </div>
+
+      <div class="memo-carousel">
+        <button class="carousel-btn prev" id="memoPrev" aria-label="Предыдущая карточка">←</button>
+        <div class="memo-track" id="memoTrack">
+          <article class="memo-slide active">
+            <div class="memo-photo" style="background-image:url(img/perehod.jpg)"></div>
+            <div class="memo-copy">
+              <span class="memo-count">01</span><h3>Как переходить дорогу</h3>
+              <p>Остановись у края дороги, посмотри по сторонам и оцени скорость транспорта. Переходи только тогда, когда убедился, что водители тебя видят и уступают.</p>
+              <ol><li>Остановись перед проезжей частью.</li><li>Посмотри налево и направо.</li><li>Убедись, что путь безопасен.</li><li>Переходи спокойно, не отвлекаясь.</li></ol>
+            </div>
+          </article>
+          <article class="memo-slide">
+            <div class="memo-photo" style="background-image:url('img/sim.jpeg')"></div>
+            <div class="memo-copy">
+              <span class="memo-count">02</span><h3>Средства индивидуальной мобильности (СИМ)</h3>
+              <p>На самокате, электросамокате или другом СИМ важно соблюдать скорость, смотреть вперёд и заранее оценивать движение людей и машин.</p>
+              <ol><li>Соблюдай правила и учитывай окружающих.</li><li>Сбавляй скорость перед переходами и перекрёстками.</li><li>Не пользуйся телефоном во время движения.</li><li>Следи за исправностью СИМ.</li></ol>
+            </div>
+          </article>
+          <article class="memo-slide">
+            <div class="memo-photo" style="background-image:url('img/svetofor.jpg')"></div>
+            <div class="memo-copy">
+              <span class="memo-count">03</span><h3>Светофор и дорожные знаки</h3>
+              <p>Сигналы светофора и знаки помогают понять, кому можно двигаться первым. Не начинай переход только потому, что рядом никого не видно.</p>
+              <ol><li>Красный — остановись.</li><li>Зелёный — переходи после проверки дороги.</li><li>Знак «Уступи дорогу» требует пропустить транспорт.</li><li>На главной дороге преимущество определяется правилами и знаками.</li></ol>
+            </div>
+          </article>
+          <article class="memo-slide">
+            <div class="memo-photo" style="background-image:url('img/temnoe.jpg')"></div>
+            <div class="memo-copy">
+              <span class="memo-count">04</span><h3>В тёмное время и при плохой погоде</h3>
+              <p>Дождь, снег, туман и темнота ухудшают обзор. Поэтому лучше двигаться медленнее и быть особенно внимательным к автомобилям.</p>
+              <ol><li>Смотри на дорогу, а не в экран.</li><li>Учитывай мокрое покрытие и плохую видимость.</li><li>Не выбегай на дорогу из-за препятствий.</li><li>Убедись, что тебя действительно заметили.</li></ol>
+            </div>
+          </article>
+          <article class="memo-slide">
+            <div class="memo-photo" style="background-image:url('img/newyork.webp')"></div>
+            <div class="memo-copy">
+              <span class="memo-count">05</span><h3>Перекрёстки и железнодорожные переезды</h3>
+              <p>На перекрёстке и возле железной дороги нельзя торопиться. Остановись, оцени обстановку и соблюдай сигналы и знаки.</p>
+              <ol><li>Переходи перекрёсток только в разрешённом месте.</li><li>Смотри на сигналы светофора и знаки.</li><li>У железнодорожного переезда дождись разрешающего сигнала.</li><li>Никогда не обходи закрытый шлагбаум.</li></ol>
+            </div>
+          </article>
+        </div>
+        <button class="carousel-btn next" id="memoNext" aria-label="Следующая карточка">→</button>
+      </div>
+      <div class="carousel-dots" id="memoDots"></div>
+    </section>
+
+    <section class="section" id="situations">
+      <div class="section-heading">
+        <span class="section-label">СИТУАЦИИ</span>
+        <h2>Опасные ситуации</h2>
+        <p>Нажми «Что делать?», чтобы увидеть конкретное действие.</p>
+      </div>
+      <div class="situation-grid">
+        <article class="info-card"><div class="card-icon">▣</div><h3>Телефон</h3><p>Отвлекает от дороги и снижает реакцию.</p><button class="what-btn">Что делать? <span>+</span></button><div class="what-answer">Убрать телефон и полностью сосредоточиться на дороге. Переходить только после оценки транспорта вокруг.</div></article>
+        <article class="info-card"><div class="card-icon">◉</div><h3>Наушники</h3><p>Можно не услышать приближающийся транспорт.</p><button class="what-btn">Что делать? <span>+</span></button><div class="what-answer">Сделать звук тише или снять наушники перед переходом, чтобы слышать окружающую обстановку.</div></article>
+        <article class="info-card"><div class="card-icon">☁</div><h3>Плохая погода</h3><p>Дождь, снег и туман ухудшают видимость.</p><button class="what-btn">Что делать? <span>+</span></button><div class="what-answer">Сбавить темп, увеличить внимание и убедиться, что водители успевают тебя заметить и остановиться.</div></article>
+        <article class="info-card"><div class="card-icon">☾</div><h3>Ночное время</h3><p>В темноте пешехода сложнее заметить.</p><button class="what-btn">Что делать? <span>+</span></button><div class="what-answer">Выбирать освещённые места, переходить по правилам и не выходить на дорогу из-за препятствий.</div></article>
+        <article class="info-card"><div class="card-icon">▱</div><h3>Выход из-за автомобиля</h3><p>Водитель может не увидеть тебя сразу.</p><button class="what-btn">Что делать? <span>+</span></button><div class="what-answer">Не выходить на дорогу вслепую. Остановиться, обеспечить обзор и проверить, нет ли машин с обеих сторон.</div></article>
+        <article class="info-card"><div class="card-icon">⚠</div><h3>Поворот автомобиля</h3><p>Машина может двигаться в твою сторону.</p><button class="what-btn">Что делать? <span>+</span></button><div class="what-answer">Перед переходом установить зрительный контакт с водителем и убедиться, что автомобиль действительно уступает.</div></article>
+      </div>
+    </section>
+
+    <section class="section checklist-section" id="checklist">
+      <div class="section-heading">
+        <span class="section-label">ПЕРЕД ДОРОГОЙ</span>
+        <h2>Быстрый чек-лист</h2>
+        <p>Проверь себя за несколько секунд перед тем, как выйти на улицу.</p>
+      </div>
+      <div class="checklist-grid">
+        <article class="check-card"><span class="check-number">01</span><div><h3>Телефон убран</h3><p>Не смотри в экран во время перехода и движения.</p></div></article>
+        <article class="check-card"><span class="check-number">02</span><div><h3>Обзор свободен</h3><p>Не выходи из-за машины, автобуса или другого препятствия вслепую.</p></div></article>
+        <article class="check-card"><span class="check-number">03</span><div><h3>Сигналы проверены</h3><p>Посмотри на светофор, дорожные знаки и убедись, что путь разрешён.</p></div></article>
+        <article class="check-card"><span class="check-number">04</span><div><h3>Водитель тебя видит</h3><p>Не рассчитывай на догадки — убедись, что автомобиль уступает.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section test-banner" id="test">
+      <div><span class="section-label">ПРОВЕРЬ СЕБЯ</span><h2>Насколько хорошо ты знаешь правила?</h2><p>По 20 вопросов для каждой группы классов и отдельные тесты по четырём темам.</p></div>
+      <a class="primary-btn" href="test.html">Пройти тест <span>→</span></a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div><span class="section-label">О ПРОЕКТЕ</span><h2>Пешеход 2.0</h2><p>Цифровая памятка для изучения правил безопасного поведения на дороге. Здесь собраны короткие советы, реальные ситуации и интерактивный тест для самопроверки.</p></div>
+      <div class="about-note"><strong>Пешеход,<br>будь внимателен<br>на дороге!</strong><span>Береги себя и других.</span></div>
+    </section>
+  </main>
+  <footer class="footer"><span>© Пешеход 2.0</span></footer>
+
+<script>
+const slides=[...document.querySelectorAll('.memo-slide')], dots=document.getElementById('memoDots');
+let memoIndex=0;
+slides.forEach((_,i)=>{const b=document.createElement('button'); b.setAttribute('aria-label','Карточка '+(i+1)); b.addEventListener('click',()=>showMemo(i)); dots.appendChild(b);});
+function showMemo(i){memoIndex=(i+slides.length)%slides.length; slides.forEach((s,n)=>s.classList.toggle('active',n===memoIndex)); [...dots.children].forEach((d,n)=>d.classList.toggle('active',n===memoIndex));}
+document.getElementById('memoPrev').addEventListener('click',()=>showMemo(memoIndex-1));
+document.getElementById('memoNext').addEventListener('click',()=>showMemo(memoIndex+1));
+showMemo(0);
+document.querySelectorAll('.what-btn').forEach(btn=>btn.addEventListener('click',()=>{const card=btn.closest('.info-card'); card.classList.toggle('open'); btn.querySelector('span').textContent=card.classList.contains('open')?'−':'+';}));
+</script>
+</body>
+</html>
